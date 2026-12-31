@@ -1,0 +1,8 @@
+{
+    "appId":  "meal-server-manager",
+    "version":  "0.10.4.0",
+    "url":  "https://github.com/isilria/meal-server-manager/releases/tag/v0.10.4",
+    "notes":  "테스트중",
+    "downloadUrl":  "https://github.com/isilria/meal-server-manager/releases/download/v0.10.4/MealServerManager-0.10.4.exe",
+    "sha256":  "2d3c07366df49684bb8912721ab47b9a4215d2502528845f514a2110c18db1b6"
+}
